@@ -9,7 +9,7 @@
 <p align="center">
   <img
     src="https://img.shields.io/badge/SMALLER%20MODEL%20%E2%86%92%20%E2%89%88%20EQUAL%20PERFORMANCE%20%E2%86%92%20SIGNIFICANTLY%20LOWER%20COST.-662E32?style=flat-square"
-    alt="SMALLER MODEL → ≈ EQUAL PERFORMANCE → SIGNIFICANTLY LOWER COST."
+    alt="SMALLER MODEL → ≈ FRONTIER PERFORMANCE → SIGNIFICANTLY LOWER COST."
     width="640">
 </p>
 
@@ -19,3 +19,8 @@
     alt="GET YOUR OWN CHEAP SPECIALIZED AI AGENTS...THAT WORK WELL!"
     width="600">
 </p>
+
+<p align="center">
+  <sub><strong><em>STOP PAYING FOR INTELLIGENCE YOU DON’T USE.</em></strong></sub>
+</p>
+
